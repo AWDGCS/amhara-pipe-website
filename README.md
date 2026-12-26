@@ -2,10 +2,7 @@
 
 A responsive, bilingual (English / Amharic) static website built with HTML5, CSS3 and vanilla JavaScript. No backend, database, Node.js or build step is required.
 
-## Run
-1. Extract the ZIP archive.
-2. Open `index.html` in Google Chrome, Edge or Firefox.
-3. Internet access is needed for the hosted Google Fonts and remote photography. The site itself is static.
+
 
 ## Included
 - `index.html` — page structure and content
